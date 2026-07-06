@@ -1,0 +1,6 @@
+*.png binary
+*.pdf binary
+*.zmx text eol=crlf
+*.md text eol=lf
+*.tex text eol=lf
+*.gitignore text eol=lf

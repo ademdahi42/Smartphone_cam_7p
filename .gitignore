@@ -1,0 +1,12 @@
+# Local build and preview artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+tmp_pdf_render/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
